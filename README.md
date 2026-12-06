@@ -3,6 +3,11 @@
   Java Full-Stack • C++ &amp; Game Internals • Python • SQL • Spigot Plugin Developer
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/sottoscrivere?style=for-the-badge&logo=github&color=58a6ff" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/sottoscrivere?affiliations=OWNER&style=for-the-badge&logo=github&color=f7df1e" alt="GitHub Stars" />
+</p>
+
 ---
 
 ### 🛠️ About Me
@@ -53,9 +58,8 @@ A Spigot `1.8.8` custom PvP sword progression plugin featuring:
 
 ---
 
-### 📊 GitHub Stats
+### 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sottoscrivere&show_icons=true&theme=tokyonight&hide_border=true" alt="sottoscrivere's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sottoscrivere&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=sottoscrivere&theme=tokyonight&hide_border=true" alt="sottoscrivere's GitHub streak" />
 </p>
